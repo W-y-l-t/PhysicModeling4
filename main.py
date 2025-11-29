@@ -88,7 +88,7 @@ def x_interval_to_energy(interval: tuple[float, float]) -> tuple[float, float]:
     E = (hbar^2 * alpha^2) / (2 m) = (hbar^2 / (2 m a^2)) * x^2
     """
     x1, x2 = interval
-    prefactor = (HBAR ** 2) / (2.0 * M_E * A ** 2) / EV  # эВ на (x^2)
+    prefactor = (HBAR ** 2) / (2.0 * M_E * A ** 2) / EV
     E1 = prefactor * x1 ** 2
     E2 = prefactor * x2 ** 2
     return E1, E2
